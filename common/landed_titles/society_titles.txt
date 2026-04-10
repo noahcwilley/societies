@@ -1,0 +1,6 @@
+﻿d_mages_guild =
+{
+	color = { 100 255 200 }
+	landless = yes
+	capital = c_arcanorum
+}

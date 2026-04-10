@@ -1,0 +1,2 @@
+﻿gui/societies_window.gui = societies_open_button
+gui/societies_window.gui = societies_window

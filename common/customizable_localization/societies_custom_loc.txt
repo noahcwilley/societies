@@ -1,0 +1,72 @@
+get_guild_rank_name = {
+	type = character
+
+	# Mages Guild ranks
+	text = {
+		trigger = {
+			has_variable = guild
+			var:guild = title:d_mages_guild
+			var:guild_rank >= 6
+		}
+		localization_key = mages_guild_rank_6
+	}
+	text = {
+		trigger = {
+			has_variable = guild
+			var:guild = title:d_mages_guild
+			var:guild_rank >= 5
+		}
+		localization_key = mages_guild_rank_5
+	}
+	text = {
+		trigger = {
+			has_variable = guild
+			var:guild = title:d_mages_guild
+			var:guild_rank >= 4
+		}
+		localization_key = mages_guild_rank_4
+	}
+	text = {
+		trigger = {
+			has_variable = guild
+			var:guild = title:d_mages_guild
+			var:guild_rank >= 3
+		}
+		localization_key = mages_guild_rank_3
+	}
+	text = {
+		trigger = {
+			has_variable = guild
+			var:guild = title:d_mages_guild
+			var:guild_rank >= 2
+		}
+		localization_key = mages_guild_rank_2
+	}
+	text = {
+		trigger = {
+			has_variable = guild
+			var:guild = title:d_mages_guild
+			var:guild_rank >= 1
+		}
+		localization_key = mages_guild_rank_1
+	}
+
+	text = {
+		fallback = yes
+		localization_key = societies_rank_none
+	}
+}
+
+get_guild_description = {
+	type = landed_title
+
+	text = {
+		trigger = { this = title:d_mages_guild }
+		localization_key = mages_guild_society_desc
+	}
+
+	text = {
+		fallback = yes
+		localization_key = societies_no_description
+	}
+}

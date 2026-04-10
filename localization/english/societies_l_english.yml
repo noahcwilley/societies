@@ -1,0 +1,16 @@
+﻿l_english:
+ SOCIETY_BUTTON:0 "#T Societies#!"
+ SOCIETIES_WINDOW_TITLE:0 "Societies"
+ SOCIETIES_SELECT_SOCIETY:0 "Select a society to view details."
+ SOCIETIES_EMPTY_LIST:0 "No societies available."
+
+ guild_prestige_label:0 "Guild Prestige:"
+ societies_rank_none:0 "Not a Member"
+ societies_leader_title:0 "Guild Leader"
+ society_no_active_mission:0 "No Active Mission"
+
+ # Mages Guild
+ d_mages_guild:0 "Mages Guild"
+ d_mages_guild_adj:0 "Mages Guild"
+ mages_guild_society_desc:0 "Founded by Vanus Galerion in the early Second Era, the Mages Guild is dedicated to providing the people of Tamriel with a scholarly and ethical environment in which to learn and practice magic, as well as goods and services pertaining to the arcane."
+ societies_no_description:0 "No description available."

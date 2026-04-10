@@ -1,0 +1,68 @@
+﻿# Mages Guild Setup #
+d_mages_guild =
+{
+	3360.1.1 =
+	{
+		holder = galerion_100
+	}
+	3360.1.1 =
+	{
+		effect =
+		{
+			set_variable =
+			{
+				name = guild_max_rank
+				value = 6
+			}
+			set_variable =
+			{
+				name = guild_prestige_cost
+				value = 500
+			}
+			set_variable = 
+			{
+				name = guild_prestige_base
+				value = 8
+			}
+			
+
+			# Add Initial Members and Initialize their variables
+			every_living_character =
+			{
+				limit = { NOT = { has_variable = guild } has_arcana = { VALUE >= 10 } }
+				
+				random_list =
+				{
+					25 =
+					{
+						set_variable = { name = guild value = title:d_mages_guild }
+
+						random_list = 
+						{
+							50 = { set_variable = { name = guild_rank value = 1 }}
+							25 = { set_variable = { name = guild_rank value = 2 }}
+							15 = { set_variable = { name = guild_rank value = 3 }}
+							7 = { set_variable = { name = guild_rank value = 4 }}
+							3 = { set_variable = { name = guild_rank value = 5 }}
+						}
+
+						title:d_mages_guild = { add_to_variable_list = { name = members target = prev } }
+					}
+					75 = {}
+				}
+			}
+
+			character:galerion_100 = 
+			{ 
+				set_variable = { name = guild value = title:d_mages_guild } set_variable = { name = guild_rank value = 6 }
+				title:d_mages_guild = { add_to_variable_list = { name = members target = prev } }
+			}
+
+			add_to_global_variable_list =
+			{
+				name = guilds
+				target = title:d_mages_guild
+			}
+		}
+	}
+}

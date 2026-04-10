@@ -1,0 +1,18 @@
+﻿window =
+{
+	name = "societies_open_button"
+	visible = yes
+	layer = windows_layer
+	parentanchor = left|top
+	position = { -5 620 }
+	size = { 50 50 }
+
+	button =
+	{
+		size = { 50 50 }
+		texture = "gfx/interface/icons/court_position_types/court_mage_court_position.dds"
+		onclick = "[GetScriptedGui('societies_toggle').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+		tooltip = "SOCIETY_BUTTON"
+	}
+}
+

@@ -1,0 +1,37 @@
+﻿select_society = {
+	scope = character
+
+	saved_scopes = { society }
+
+	is_shown = { always = yes }
+
+	effect = {
+		set_variable = {
+			name = selected_society
+			value = scope:society
+		}
+	}
+}
+
+societies_toggle =
+{
+	is_shown =
+	{
+		has_character_flag = societies_window_open
+	}
+
+	effect =
+	{
+		if = 
+		{
+			limit = { has_character_flag = societies_window_open }
+			remove_character_flag = societies_window_open
+			remove_variable = selected_society
+		}
+		else =
+		{
+			add_character_flag = societies_window_open
+			set_variable = { name = selected_society value = title:d_mages_guild }
+		}
+	}
+}

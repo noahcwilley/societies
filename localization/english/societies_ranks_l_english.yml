@@ -1,0 +1,8 @@
+﻿l_english:
+ # Mages Guild ranks (1-6)
+ mages_guild_rank_1:0 "Apprentice"
+ mages_guild_rank_2:0 "Journeyman"
+ mages_guild_rank_3:0 "Evoker"
+ mages_guild_rank_4:0 "Wizard"
+ mages_guild_rank_5:0 "Master-Wizard"
+ mages_guild_rank_6:0 "Arch-Mage"
